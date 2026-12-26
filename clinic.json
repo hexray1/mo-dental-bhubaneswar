@@ -1,0 +1,219 @@
+{
+ "slug": "mo-dental-bhubaneswar",
+ "name": "MO Dental Clinic",
+ "short_name": "MO Dental",
+ "brand_mark": "M",
+ "tagline": "We Care, You Smile · Mancheswar, Bhubaneswar",
+ "city": "Bhubaneswar",
+ "area": "Mancheswar",
+ "state": "Odisha",
+ "pincode": "751010",
+ "address": "Plot No. 2405, in front of Apollo Pharmacy, Golakha, Mancheswar, Bhubaneswar, Odisha 751010",
+ "landmark": "In front of Apollo Pharmacy, Golakha, Mancheswar.",
+ "phone_display": "070085 20133",
+ "phone_tel": "+917008520133",
+ "whatsapp": null,
+ "email": null,
+ "rating": 5.0,
+ "review_count": 240,
+ "five_star_count": null,
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=MO+Dental+Clinic+Bhubaneswar+Mancheswar",
+ "maps_embed": null,
+ "site_url": "https://mo-dental-bhubaneswar.vercel.app",
+ "hours": [
+  {
+   "days": "Monday – Sunday",
+   "time": "9:30 AM – 9:00 PM"
+  }
+ ],
+ "hours_summary": "Open daily 9:30 AM – 9 PM",
+ "open_hours": {
+  "0": [
+   [
+    9.5,
+    21
+   ]
+  ],
+  "1": [
+   [
+    9.5,
+    21
+   ]
+  ],
+  "2": [
+   [
+    9.5,
+    21
+   ]
+  ],
+  "3": [
+   [
+    9.5,
+    21
+   ]
+  ],
+  "4": [
+   [
+    9.5,
+    21
+   ]
+  ],
+  "5": [
+   [
+    9.5,
+    21
+   ]
+  ],
+  "6": [
+   [
+    9.5,
+    21
+   ]
+  ]
+ },
+ "doctor": {
+  "name": "Dr. Subhashree Dash",
+  "role": "Dental Surgeon",
+  "qualifications": null,
+  "bio": [
+   "Dr. Subhashree Dash leads MO Dental Clinic at Mancheswar, Bhubaneswar, under a simple promise: We Care, You Smile. Patients describe treatment so gentle that even those scared of needles did not feel it.",
+   "From a five-year-old's filling handled calmly to root canal treatment with a zirconia crown, reviews highlight clear explanations, root-cause discussions and convenient solutions."
+  ],
+  "focus": [
+   "Root Canal Treatment",
+   "Zirconia Crowns",
+   "Kids Dentistry",
+   "Cosmetic Dentistry"
+  ]
+ },
+ "languages": [
+  "Odia",
+  "English"
+ ],
+ "services_listed": [
+  "dental-implants",
+  "root-canal",
+  "braces-aligners",
+  "crowns-bridges",
+  "cleaning-whitening",
+  "cosmetic-smile-design",
+  "kids-dentistry",
+  "dentures",
+  "oral-surgery"
+ ],
+ "facilities": [
+  "Appointments recommended",
+  "Restroom",
+  "NFC mobile payments accepted"
+ ],
+ "consult_fee": null,
+ "accent": {
+  "accent": "#1d4ed8",
+  "accent_d": "#173ea8",
+  "accent_soft": "#e3ebfd",
+  "ink": "#0a1836",
+  "ink_2": "#12264f",
+  "glow": "rgba(29,78,216,.22)"
+ },
+ "images": {
+  "hero": "4269361.jpg",
+  "about": "3845189.jpg",
+  "doctor": "3845125.jpg",
+  "gallery": [
+   "4269361.jpg",
+   "6627574.jpg",
+   "3845625.jpg",
+   "6809650.jpg",
+   "3881313.jpg",
+   "6502306.jpg",
+   "4269692.jpg",
+   "7788363.jpg"
+  ]
+ },
+ "copy": {
+  "hero_lines": [
+   "We care, *you smile*",
+   "Mancheswar's complete dental care"
+  ],
+  "hero_sub": "MO Dental Clinic in Mancheswar, Bhubaneswar offers complete dental care for a healthy, happy smile — check-ups, X-ray, fillings, root canal, implants, orthodontics and more, open every day till 9 PM.",
+  "why_intro": "Why Mancheswar smiles with MO Dental",
+  "why_points": [
+   [
+    "Complete care under one roof",
+    "Check-ups, X-ray, scaling, RCT, crowns, implants, braces, whitening, kids and cosmetic dentistry."
+   ],
+   [
+    "So gentle, needles disappear",
+    "A patient scared of needles wrote that she did not even feel the treatment."
+   ],
+   [
+    "Explained to the root cause",
+    "Dr. Subhashree discusses the problem and explains the root cause before suggesting a solution."
+   ],
+   [
+    "Open long hours, daily",
+    "9:30 AM to 9 PM every day — treatment that fits work, school and family life."
+   ]
+  ],
+  "about_intro": "Complete dental care for a healthy and happy smile",
+  "about_paras": [
+   "MO Dental Clinic at Plot No. 2405, in front of Apollo Pharmacy, Golakha, Mancheswar, serves Bhubaneswar with one promise: We Care, You Smile.",
+   "The clinic lists an unusually complete range — check-ups and X-ray, fillings, scaling and tooth cleaning, root canal treatment, crowns and bridges, extraction and surgeries, orthodontic correction, implants, tooth whitening, paediatric dentistry, cosmetic procedures, dentures and gum surgeries."
+  ],
+  "doctor_intro": "Dr. Subhashree Dash is loved by patients for calm, patient treatment — children and nervous adults alike leave smiling openly.",
+  "journey_intro": "From check-up to confident smile, a clear and comfortable journey at MO Dental.",
+  "reviews_intro": "Real patient experiences from MO Dental Clinic, Mancheswar.",
+  "location_note": "Find us at Plot No. 2405, in front of Apollo Pharmacy, Golakha, Mancheswar, Bhubaneswar 751010 — open daily 9:30 AM to 9 PM.",
+  "footer_about": "MO Dental Clinic, Mancheswar, Bhubaneswar — We Care, You Smile. Complete dental care led by Dr. Subhashree Dash, open every day.",
+  "cta_title": "Your smile, our passion",
+  "cta_sub": "Call MO Dental Clinic to book your appointment today.",
+  "seo_title": "MO Dental Clinic, Mancheswar Bhubaneswar | Dr. Subhashree Dash",
+  "seo_desc": "MO Dental Clinic, Mancheswar, Bhubaneswar — implants, root canal, zirconia crowns, braces, kids and cosmetic dentistry. We Care, You Smile. Call 070085 20133."
+ },
+ "reviews": [
+  {
+   "name": "Anonymous",
+   "stars": 5,
+   "treatment": "Dental Treatment",
+   "text": "I'm scared of needles, but I didn't even feel the treatment when they did it. Especially Dr. Subhashree madam did it so perfectly. Thank you Mo Dental Clinic for making me smile openly."
+  },
+  {
+   "name": "Anonymous",
+   "stars": 5,
+   "treatment": "Kids Filling",
+   "text": "I took my 5 year old son for teeth filling. Dr Subhashree Dash ma'am did the procedure very calmly and patiently with my son. She discusses the problem and explains the root cause."
+  },
+  {
+   "name": "Anonymous",
+   "stars": 5,
+   "treatment": "Root Canal & Zirconia Crown",
+   "text": "I had a root canal treatment and zirconia crown done at Mo Dental Clinic. The doctor was very professional, and I felt well cared for throughout the entire process."
+  }
+ ],
+ "faqs": [
+  [
+   "Where is MO Dental Clinic in Bhubaneswar?",
+   "Plot No. 2405, in front of Apollo Pharmacy, Golakha, Mancheswar, Bhubaneswar, Odisha 751010."
+  ],
+  [
+   "What are the timings?",
+   "Open every day from 9:30 AM to 9:00 PM, including Sundays."
+  ],
+  [
+   "Who is the doctor?",
+   "Dr. Subhashree Dash leads treatment at MO Dental Clinic."
+  ],
+  [
+   "Which treatments are available?",
+   "Check-ups, X-ray, fillings, scaling, root canal, crowns and bridges, extraction and surgeries, orthodontics, implants, whitening, paediatric and cosmetic dentistry, dentures and gum surgeries."
+  ],
+  [
+   "Do you treat children?",
+   "Yes — paediatric dentistry is listed, and parents praise the calm, patient handling of young children."
+  ],
+  [
+   "How do I book?",
+   "Call 070085 20133. Appointments are recommended. Treatment costs are confirmed after examination."
+  ]
+ ]
+}
